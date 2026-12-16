@@ -21,7 +21,7 @@
 
 <plugin>
 <title>[COLORwhite]Debrid Movies[/COLOR]</title>
-<link>plugin://plugin.video.valar/</link>
+<link>plugin://plugin.video.valar/get_list/https://bitbucket.org/halcyonhal/main/raw/main/valardebrid.json</link>
 <thumbnail></thumbnail>
 <fanart></fanart>
 </plugin>
