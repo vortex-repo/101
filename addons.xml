@@ -186,6 +186,30 @@
   </assets>
   </extension>
 </addon>
+<addon id="plugin.video.skynet" name="[COLORgold]Skynet[/COLOR]" version="1.0.2" provider-name="">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+		<import addon="script.module.resolveurl"/>
+		<import addon="script.module.requests" />
+        <import addon="script.module.resolveurl"/>
+        <import addon="script.module.inputstreamhelper"/>
+        <import addon="inputstream.adaptive"/>
+    </requires>
+	 <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en"></summary>
+	<description lang="en_GB">(This Addon Uses Cached Streams From All-Debrid, Other Services May Work)</description>
+    <platform>all</platform>
+    <language>en</language>
+    <license>GPL-2.0-or-later</license>
+	<assets>
+		<icon>icon.png</icon>
+		<fanart>fanart.jpg</fanart>
+  </assets>
+  </extension>
+</addon>
 <addon id="script.ezmaintenanceplus" name="EZ Maintenance+" version="2023.01.09.0" provider-name="aenema, peno">
   <requires>
     <import addon="script.module.requests" version="1.0.0" />
