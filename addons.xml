@@ -158,7 +158,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.valar" name="Valar" version="1.2.2" provider-name="">
+<addon id="plugin.video.valar" name="Valar" version="1.2.4" provider-name="">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" />
@@ -176,7 +176,7 @@
     <provides>video</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <summary lang="en_GB">Requires A Debrid Service</summary>
+    <summary lang="en_GB">Mixed Free And Debrid</summary>
     <platform>all</platform>
     <language>en</language>
     <license>GPL-2.0-or-later</license>
